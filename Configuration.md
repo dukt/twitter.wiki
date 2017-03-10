@@ -1,5 +1,6 @@
 # cacheDuration
 The amount of time cache should last.
+
 See [http://www.php.net/manual/en/dateinterval.construct.php](http://www.php.net/manual/en/dateinterval.construct.php)
 
     'cacheDuration' => 'PT10M',
