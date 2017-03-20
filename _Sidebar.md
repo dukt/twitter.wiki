@@ -15,5 +15,5 @@
 
 ### Twig
 
-- [Twig Filters](twig-filters)
-- [Twig Functions](twig-functions)
+- [Filters](twig-filters)
+- [Functions](twig-functions)
