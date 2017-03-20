@@ -4,10 +4,10 @@
 - [Installation](installation)
 - [Configuration](configuration)
 
-## Widgets
+### Widgets
 
 - Search Widget
 
-## Fields
+### Fields
 
 - Tweet Field
