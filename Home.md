@@ -1,4 +1,4 @@
-# Twitter plugin for Craft CMS
+# Twitter plugin for Craft CMS 3.0
 
 Tweet field, search widget, embeds, and authenticated Twitter API requests for Craft CMS.
 
